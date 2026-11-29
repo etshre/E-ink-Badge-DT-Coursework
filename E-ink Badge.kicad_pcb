@@ -5639,6 +5639,30 @@
 		(layer "Edge.Cuts")
 		(uuid "b49d4025-94cb-4262-bf23-00a688b58478")
 	)
+	(gr_text "-(BLACK)"
+		(at 99.63 48.88 0)
+		(layer "F.SilkS")
+		(uuid "41ee4c9f-6dbf-4a84-8a0b-e96efbb2d5cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "+ (RED)"
+		(at 100.59 45.96 0)
+		(layer "F.SilkS")
+		(uuid "d0044b46-59ff-4c48-b99e-eda977008897")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
 	(via
 		(at 112.9 39.23)
 		(size 0.6)
