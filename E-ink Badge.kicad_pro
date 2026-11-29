@@ -504,7 +504,7 @@
       "plot": "drill files/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "E-ink Badge.step",
       "svg": "",
       "vrml": ""
     },
